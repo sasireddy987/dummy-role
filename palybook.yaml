@@ -1,0 +1,8 @@
+- name: Practice Ansible on my own machine
+  hosts: local
+  connection: local
+  tasks:
+    - name: Install Git
+      apt:
+        name: git
+        state: present
